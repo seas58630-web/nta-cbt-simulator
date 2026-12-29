@@ -1,0 +1,21 @@
+# Installers & large binaries (prevents accidentally pushing >100 MB files to GitHub)
+*.exe
+*.msi
+*.dmg
+*.zip
+*.tar.gz
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.log
+
+# Node / local build artifacts (if ever added)
+node_modules/
+dist/
+.env
+.env.*

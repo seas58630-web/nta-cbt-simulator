@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NTA CBT Simulator — JEE Main &amp; NEET</title>
+
+  <!-- KaTeX for crisp LaTeX math rendering (inline $...$ and block $$...$$) -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css"
+    crossorigin="anonymous"
+  />
+  <script
+    defer
+    src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"
+    crossorigin="anonymous"
+  ></script>
+  <script
+    defer
+    src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    crossorigin="anonymous"
+  ></script>
+
+  <!-- Application Styles -->
+  <link rel="stylesheet" href="./css/main.css" />
+  <link rel="stylesheet" href="./css/cbt.css" />
+</head>
+<body>
+  <!-- Root Views (only one active at a time) -->
+  <div id="view-auth" class="app-view hidden"></div>
+  <div id="view-admin" class="app-view hidden"></div>
+  <div id="view-dashboard" class="app-view hidden"></div>
+  <div id="view-editor" class="app-view hidden"></div>
+  <div id="view-cbt" class="app-view hidden"></div>
+  <div id="view-results" class="app-view hidden"></div>
+
+  <!-- Global Modal Host -->
+  <div id="modal-root" class="modal-backdrop hidden" role="dialog" aria-modal="true"></div>
+
+  <!-- Image Lightbox for Zooming Question Diagrams -->
+  <div id="lightbox-root" class="lightbox-backdrop hidden" aria-label="Image preview">
+    <button type="button" class="lightbox-close" id="lightbox-close" title="Close (Esc)">&times;</button>
+    <img id="lightbox-img" src="" alt="Enlarged question diagram" />
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div id="toast-root" class="toast-container" aria-live="polite"></div>
+
+  <!-- Application Scripts (classic scripts for full file:// and HTTP compatibility) -->
+  <script src="./js/utils.js"></script>
+  <script src="./js/sample-data.js"></script>
+  <script src="./js/storage.js"></script>
+  <script src="./js/auth.js"></script>
+  <script src="./js/admin.js"></script>
+  <script src="./js/scoring.js"></script>
+  <script src="./js/dashboard.js"></script>
+  <script src="./js/cbt.js"></script>
+  <script src="./js/results.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>
